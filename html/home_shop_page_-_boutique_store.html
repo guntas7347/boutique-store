@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Boutique Store | Royal Punjabi Suits</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d41121",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221012",
+                        "cream-base": "#F5F5DC",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"],
+                        "serif": ["Playfair Display", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #d41121;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+<!-- Top Promo Bar -->
+<div class="bg-primary text-white text-center py-2 text-xs tracking-widest uppercase font-medium">
+        Free International Shipping on orders above ₹50,000 | New Festive Collection Live
+    </div>
+<!-- Navigation Header -->
+<nav class="sticky top-0 z-50 bg-white/95 dark:bg-background-dark/95 backdrop-blur-md border-b border-primary/10">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<!-- Brand Title -->
+<div class="flex-shrink-0 flex flex-col">
+<span class="font-serif text-2xl font-bold tracking-tight text-primary">BOUTIQUE STORE</span>
+<span class="text-[10px] tracking-[0.3em] uppercase opacity-70">Royal Punjabi Heritage</span>
+</div>
+<!-- Desktop Search -->
+<div class="hidden md:flex flex-1 max-w-md mx-8">
+<div class="relative w-full">
+<input class="w-full bg-background-light dark:bg-slate-800 border-none rounded-full py-2 pl-10 pr-4 text-sm focus:ring-1 focus:ring-primary" placeholder="Search for Anarkalis, Shararas..." type="text"/>
+<span class="material-icons absolute left-3 top-2 text-slate-400 text-xl">search</span>
+</div>
+</div>
+<!-- Utility Icons -->
+<div class="flex items-center space-x-6">
+<button class="hover:text-primary transition-colors flex items-center">
+<span class="material-icons">person_outline</span>
+</button>
+<button class="hover:text-primary transition-colors flex items-center relative">
+<span class="material-icons">favorite_border</span>
+<span class="absolute -top-1 -right-1 bg-primary text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">2</span>
+</button>
+<button class="hover:text-primary transition-colors flex items-center relative">
+<span class="material-icons">shopping_bag</span>
+<span class="absolute -top-1 -right-1 bg-primary text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">3</span>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<!-- Hero Section / Breadcrumb -->
+<div class="mb-8">
+<nav aria-label="Breadcrumb" class="flex text-xs uppercase tracking-widest text-slate-500 mb-4">
+<ol class="flex items-center space-x-2">
+<li><a class="hover:text-primary" href="#">Home</a></li>
+<li><span class="mx-2">/</span></li>
+<li class="text-primary font-bold">Shop All Collections</li>
+</ol>
+</nav>
+<h1 class="font-serif text-4xl font-bold text-slate-900 dark:text-white">The Royal Collection</h1>
+<p class="mt-2 text-slate-600 dark:text-slate-400 max-w-2xl font-light italic">Handcrafted elegance featuring authentic Punjabi silhouettes, intricate zari work, and premium silks.</p>
+</div>
+<div class="flex flex-col lg:flex-row gap-8">
+<!-- Sidebar Filters -->
+<aside class="w-full lg:w-64 flex-shrink-0">
+<div class="sticky top-28 space-y-8">
+<!-- Category -->
+<div>
+<h3 class="font-serif text-lg font-bold mb-4 border-b border-primary/20 pb-2">Collections</h3>
+<ul class="space-y-3 text-sm">
+<li><label class="flex items-center cursor-pointer group"><input class="rounded text-primary focus:ring-primary mr-3" type="checkbox"/><span class="group-hover:text-primary transition-colors">Anarkali Suits</span></label></li>
+<li><label class="flex items-center cursor-pointer group"><input checked="" class="rounded text-primary focus:ring-primary mr-3" type="checkbox"/><span class="group-hover:text-primary transition-colors text-primary font-medium">Salwar Kameez</span></label></li>
+<li><label class="flex items-center cursor-pointer group"><input class="rounded text-primary focus:ring-primary mr-3" type="checkbox"/><span class="group-hover:text-primary transition-colors">Sharara Sets</span></label></li>
+<li><label class="flex items-center cursor-pointer group"><input class="rounded text-primary focus:ring-primary mr-3" type="checkbox"/><span class="group-hover:text-primary transition-colors">Patiala Heritage</span></label></li>
+<li><label class="flex items-center cursor-pointer group"><input class="rounded text-primary focus:ring-primary mr-3" type="checkbox"/><span class="group-hover:text-primary transition-colors">Bridal Couture</span></label></li>
+</ul>
+</div>
+<!-- Color -->
+<div>
+<h3 class="font-serif text-lg font-bold mb-4 border-b border-primary/20 pb-2">Palette</h3>
+<div class="flex flex-wrap gap-3">
+<button class="w-8 h-8 rounded-full border border-slate-200 bg-white" title="Cream"></button>
+<button class="w-8 h-8 rounded-full border border-slate-200 bg-[#d41121]" title="Royal Red"></button>
+<button class="w-8 h-8 rounded-full border border-slate-200 bg-[#004225]" title="Emerald"></button>
+<button class="w-8 h-8 rounded-full border border-slate-200 bg-[#FFD700]" title="Gold"></button>
+<button class="w-8 h-8 rounded-full border border-slate-200 bg-[#800020]" title="Burgundy"></button>
+</div>
+</div>
+<!-- Size -->
+<div>
+<h3 class="font-serif text-lg font-bold mb-4 border-b border-primary/20 pb-2">Size</h3>
+<div class="grid grid-cols-3 gap-2">
+<button class="py-2 text-xs border border-slate-200 rounded-lg hover:border-primary hover:text-primary transition-all">S</button>
+<button class="py-2 text-xs border border-primary bg-primary/10 text-primary font-bold rounded-lg">M</button>
+<button class="py-2 text-xs border border-slate-200 rounded-lg hover:border-primary hover:text-primary transition-all">L</button>
+<button class="py-2 text-xs border border-slate-200 rounded-lg hover:border-primary hover:text-primary transition-all">XL</button>
+<button class="py-2 text-xs border border-slate-200 rounded-lg hover:border-primary hover:text-primary transition-all">XXL</button>
+<button class="py-2 text-xs border border-slate-200 rounded-lg hover:border-primary hover:text-primary transition-all">Custom</button>
+</div>
+</div>
+<!-- Price Range -->
+<div>
+<h3 class="font-serif text-lg font-bold mb-4 border-b border-primary/20 pb-2">Price Range</h3>
+<input class="w-full accent-primary h-1 bg-slate-200 rounded-lg appearance-none cursor-pointer" max="100000" min="5000" step="1000" type="range"/>
+<div class="flex justify-between mt-2 text-xs font-medium text-slate-500">
+<span>₹5,000</span>
+<span>₹1,00,000+</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Product Grid -->
+<div class="flex-1">
+<!-- Sorting & View Options -->
+<div class="flex justify-between items-center mb-6 pb-4 border-b border-primary/10">
+<span class="text-sm font-light text-slate-500">Showing <span class="text-slate-900 dark:text-white font-semibold">12</span> of <span class="text-slate-900 dark:text-white font-semibold">48</span> products</span>
+<div class="flex items-center space-x-4">
+<select class="bg-transparent border-none text-sm font-medium focus:ring-0 cursor-pointer">
+<option>Sort by: Newest Arrivals</option>
+<option>Price: Low to High</option>
+<option>Price: High to Low</option>
+<option>Popularity</option>
+</select>
+</div>
+</div>
+<!-- Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-x-6 gap-y-10">
+<!-- Product Card 1 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-slate-100 mb-4">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Elegant maroon Anarkali suit with gold embroidery" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAec-Mwykbnv1aKhC1YPUvSk6Cq8g4nN6tYPmfUIEeygVdUr_P-t4tEQ0CUo9qkddVKjFZaqXsrXkAjIaf9ztEUOG7hQR-HldwD151pgqySMwigSkJYFewmOK7l12aFJ2_4rjV_3bxxWvsJilFqZT3PRl3s5oqUvYAlkLq2Zd-iBtd2aI26NeXUSgUVhSotsRZ6YVazREKhz5NarekNW64NWI-KZHPdb0p58WhJtm161mPDE3qrOxTgSm5NRVXjMYyogJlu0Ug-oEk"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-center pb-6">
+<button class="bg-white text-slate-900 px-6 py-2.5 rounded-full text-xs font-bold tracking-widest uppercase shadow-xl hover:bg-primary hover:text-white transition-all transform translate-y-4 group-hover:translate-y-0 duration-300">
+                                    Quick View
+                                </button>
+</div>
+<span class="absolute top-4 left-4 bg-primary text-white text-[10px] px-3 py-1 rounded-full uppercase tracking-widest font-bold">New</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-serif text-lg group-hover:text-primary transition-colors cursor-pointer">Zari-Work Velvet Anarkali</h3>
+<p class="text-xs text-slate-500 italic">Heritage Collection | Deep Maroon</p>
+<div class="flex items-center space-x-2 pt-1">
+<span class="font-bold text-slate-900 dark:text-white">₹24,999</span>
+<span class="text-xs text-slate-400 line-through">₹32,000</span>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-slate-100 mb-4">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Cream and gold silk Salwar Kameez set" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAznP16Is-2WZrRqJsbQj4NjQKg7eUtoKhpQyhk95e8gBe9A2FgXfrnmiDZ2yh9A7N5zCsgslLUM-UEU7ePXH8EvNE8EMfoVOp3gaSDBsWi3KJ-__cg5MmLuls3b0KjNc4yjbHlP6q2vOl6NlwRhIE_ah3TQ5WYVOxeTDijCeiVMnLu0mheFJppGshmrvv141unKQ7G2LlFimJb2-ylcVeTHtfz_O-fIObBNiIsg2mG_ftIxdWd_DRnMvxPzmpAk4IBPNPJFmy_py4"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-center pb-6">
+<button class="bg-white text-slate-900 px-6 py-2.5 rounded-full text-xs font-bold tracking-widest uppercase shadow-xl hover:bg-primary hover:text-white transition-all transform translate-y-4 group-hover:translate-y-0 duration-300">
+                                    Quick View
+                                </button>
+</div>
+</div>
+<div class="space-y-1">
+<h3 class="font-serif text-lg group-hover:text-primary transition-colors cursor-pointer">Silk Tussar Sharara</h3>
+<p class="text-xs text-slate-500 italic">Minimalist Luxe | Ivory Cream</p>
+<div class="flex items-center space-x-2 pt-1">
+<span class="font-bold text-slate-900 dark:text-white">₹18,500</span>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-slate-100 mb-4">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Handcrafted emerald green Punjabi suit" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAhdIQYCrhp_3tlBiVhtY0PMhf_1BFPZrGNSqrMcz6GAkQ7dHk1JenHfgh8BmiGxxnbW-zn5XXbEq3M2tWWMS06DzICcvzxvdD4SS81Y6R9xVMvdizc4u8mQ8PHYryVbYmK2kr6FlbGonzO2QBEcboM4J3QvYlI1xmFcmFKBl4nhCMzTitXXgtsguOoEUiU9W9JfdZ4hDzGA5SnhVMs1xreM2fAxHQYd8VQBLOulGua0x87WAIpeVT7Zbb60KPq5sIVKVLZXSyuU8"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-center pb-6">
+<button class="bg-white text-slate-900 px-6 py-2.5 rounded-full text-xs font-bold tracking-widest uppercase shadow-xl hover:bg-primary hover:text-white transition-all transform translate-y-4 group-hover:translate-y-0 duration-300">
+                                    Quick View
+                                </button>
+</div>
+<span class="absolute top-4 left-4 bg-primary text-white text-[10px] px-3 py-1 rounded-full uppercase tracking-widest font-bold">Limited</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-serif text-lg group-hover:text-primary transition-colors cursor-pointer">Emerald Gota Patti Suit</h3>
+<p class="text-xs text-slate-500 italic">Festive Edit | Forest Green</p>
+<div class="flex items-center space-x-2 pt-1">
+<span class="font-bold text-slate-900 dark:text-white">₹14,999</span>
+<span class="text-xs text-slate-400 line-through">₹20,000</span>
+</div>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-slate-100 mb-4">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Pastel pink embroidered dupatta and suit" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArH2arKEjbUynzh_HUqCPxpo73YuEIeH9Q2dqRxe2gog4VmwUE8N2uCfix4JNyNAQHIe1LKci8o5Ow_R2Cuq9Lx-5Dp2A998A_IDC464lOxJDDzHNN7W9dUIIDi6WaHaoJZtjVX3LvxR_Z4kh-wzx6W7TsF55KcNHyV4xH42gh5f3lGyGS3AMiyEXTe_gikcAkogUUI52hN_kZZ8Vl7pWIOwEVRtLZEbznIFvrpV-wWNmPU-6URwG0ZcY_3W9rMouton6uiL3hR6w"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-center pb-6">
+<button class="bg-white text-slate-900 px-6 py-2.5 rounded-full text-xs font-bold tracking-widest uppercase shadow-xl hover:bg-primary hover:text-white transition-all transform translate-y-4 group-hover:translate-y-0 duration-300">
+                                    Quick View
+                                </button>
+</div>
+</div>
+<div class="space-y-1">
+<h3 class="font-serif text-lg group-hover:text-primary transition-colors cursor-pointer">Peachy Blossom Patiala</h3>
+<p class="text-xs text-slate-500 italic">Daily Luxe | Pastel Pink</p>
+<div class="flex items-center space-x-2 pt-1">
+<span class="font-bold text-slate-900 dark:text-white">₹9,999</span>
+</div>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-slate-100 mb-4">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Mustard yellow silk festive Punjabi suit" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkh8saIprOrkgSzgMC3nGQa6BwYLGh2s-xhNZFI7-tGOkxsXmckAkk_lHA-z-LYtabzG-sT2aHEAx7ayodkpqJrowSXkN8u_6GT0mNINvxT-B19eFaYVt4zOw1NVOBw-8KuGRP3ujShjqUjKWY_cxmLKnrai5iluqN3MGPY6eH4Y-tAWPdOfYTHEbFdecnODB93AnLfr1qBRg6riKU0MspDY-ttdD7WqjpClNahrz8ar6tze_CtEwP0OhEt3-QE-OEO1H1Pb5DYeg"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-center pb-6">
+<button class="bg-white text-slate-900 px-6 py-2.5 rounded-full text-xs font-bold tracking-widest uppercase shadow-xl hover:bg-primary hover:text-white transition-all transform translate-y-4 group-hover:translate-y-0 duration-300">
+                                    Quick View
+                                </button>
+</div>
+</div>
+<div class="space-y-1">
+<h3 class="font-serif text-lg group-hover:text-primary transition-colors cursor-pointer">Sun-Drenched Silk Set</h3>
+<p class="text-xs text-slate-500 italic">Bridal Haldi | Mustard Gold</p>
+<div class="flex items-center space-x-2 pt-1">
+<span class="font-bold text-slate-900 dark:text-white">₹32,000</span>
+</div>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="group">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl bg-slate-100 mb-4">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Midnight blue velvet suit with silver embroidery" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCclQjTnxolqFRREmbV4IdaP-zx5nhPfNAC-6UVkMScLtOjzoLCrM1y0-geuykHGxEziV3y5jn0Zpj8SqCtdM7hnIM_C-s6Vxr-VOSLZsCQM843vkUQQieCXsJBu41o14C26V_ySuXy3r2hlceSBKhyyCM_i55nJP7pFuDSsmc2aNbjyt5LnvXPTA378-PT7SP04z-IUY8KZiwxHK8LLTPUmURTxYihNAzS_ecckMQxMGio6QmA-EPt44Amu2pVi0gET4qfT560sfc"/>
+<div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-center pb-6">
+<button class="bg-white text-slate-900 px-6 py-2.5 rounded-full text-xs font-bold tracking-widest uppercase shadow-xl hover:bg-primary hover:text-white transition-all transform translate-y-4 group-hover:translate-y-0 duration-300">
+                                    Quick View
+                                </button>
+</div>
+<span class="absolute top-4 left-4 bg-slate-900 text-white text-[10px] px-3 py-1 rounded-full uppercase tracking-widest font-bold">Sold Out</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-serif text-lg group-hover:text-primary transition-colors cursor-pointer text-slate-400">Midnight Silver Anarkali</h3>
+<p class="text-xs text-slate-500 italic">Royal Night | Deep Navy</p>
+<div class="flex items-center space-x-2 pt-1">
+<span class="font-bold text-slate-400">₹45,000</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-16 flex justify-center">
+<nav class="flex items-center space-x-2">
+<button class="p-2 rounded-lg hover:bg-primary/10 transition-colors">
+<span class="material-icons text-sm">chevron_left</span>
+</button>
+<button class="w-10 h-10 rounded-lg bg-primary text-white font-bold text-sm">1</button>
+<button class="w-10 h-10 rounded-lg hover:bg-primary/10 transition-colors text-sm">2</button>
+<button class="w-10 h-10 rounded-lg hover:bg-primary/10 transition-colors text-sm">3</button>
+<span class="px-2">...</span>
+<button class="w-10 h-10 rounded-lg hover:bg-primary/10 transition-colors text-sm">8</button>
+<button class="p-2 rounded-lg hover:bg-primary/10 transition-colors">
+<span class="material-icons text-sm">chevron_right</span>
+</button>
+</nav>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-background-dark border-t border-primary/10 mt-20">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-1">
+<span class="font-serif text-xl font-bold text-primary tracking-tight">BOUTIQUE STORE</span>
+<p class="mt-4 text-sm text-slate-500 leading-relaxed italic">
+                        Preserving the rich heritage of Punjabi craftsmanship through generations of expert tailoring and design.
+                    </p>
+<div class="flex space-x-4 mt-6">
+<a class="text-slate-400 hover:text-primary" href="#"><span class="material-icons">facebook</span></a>
+<a class="text-slate-400 hover:text-primary" href="#"><span class="material-icons">camera_alt</span></a>
+<a class="text-slate-400 hover:text-primary" href="#"><span class="material-icons">alternate_email</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-serif text-sm font-bold uppercase tracking-widest mb-6">Our Heritage</h4>
+<ul class="space-y-3 text-sm text-slate-600 dark:text-slate-400">
+<li><a class="hover:text-primary" href="#">About Our Craft</a></li>
+<li><a class="hover:text-primary" href="#">Artisans &amp; Weavers</a></li>
+<li><a class="hover:text-primary" href="#">Sustainability</a></li>
+<li><a class="hover:text-primary" href="#">Boutique Locations</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-serif text-sm font-bold uppercase tracking-widest mb-6">Customer Care</h4>
+<ul class="space-y-3 text-sm text-slate-600 dark:text-slate-400">
+<li><a class="hover:text-primary" href="#">Sizing Guide</a></li>
+<li><a class="hover:text-primary" href="#">Shipping Policy</a></li>
+<li><a class="hover:text-primary" href="#">Returns &amp; Exchanges</a></li>
+<li><a class="hover:text-primary" href="#">Track Your Order</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-serif text-sm font-bold uppercase tracking-widest mb-6">Newsletter</h4>
+<p class="text-sm text-slate-500 mb-4 italic font-light">Join the elite list for collection early-access.</p>
+<div class="relative">
+<input class="w-full bg-background-light dark:bg-slate-800 border-none rounded-lg py-3 pr-12 text-sm focus:ring-1 focus:ring-primary" placeholder="Your email address" type="email"/>
+<button class="absolute right-2 top-2 p-1 text-primary hover:scale-110 transition-transform">
+<span class="material-icons">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-16 pt-8 border-t border-slate-100 dark:border-slate-800 flex flex-col md:row justify-between items-center space-y-4 md:space-y-0">
+<p class="text-[10px] uppercase tracking-widest text-slate-400">© 2024 Boutique Store India Private Limited. All Rights Reserved.</p>
+<div class="flex space-x-6 text-[10px] uppercase tracking-widest text-slate-400">
+<a class="hover:text-primary" href="#">Privacy Policy</a>
+<a class="hover:text-primary" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

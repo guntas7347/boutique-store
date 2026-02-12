@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shopping Cart - Royal Punjabi Boutique</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d41121",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221012",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .luxury-shadow {
+            box-shadow: 0 4px 20px -2px rgba(212, 17, 33, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-100 min-h-screen">
+<!-- Navigation -->
+<nav class="border-b border-primary/10 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md sticky top-0 z-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between h-20 items-center">
+<div class="flex-shrink-0 flex items-center">
+<span class="text-2xl font-extrabold tracking-tighter text-primary">ROYAL PUNJABI</span>
+</div>
+<div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest">
+<a class="hover:text-primary transition-colors" href="#">New Arrivals</a>
+<a class="hover:text-primary transition-colors" href="#">Suits</a>
+<a class="hover:text-primary transition-colors" href="#">Lehengas</a>
+<a class="hover:text-primary transition-colors" href="#">Bespoke</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="p-2 hover:bg-primary/5 rounded-full transition-colors">
+<span class="material-icons text-xl">search</span>
+</button>
+<button class="p-2 hover:bg-primary/5 rounded-full transition-colors relative">
+<span class="material-icons text-xl">shopping_bag</span>
+<span class="absolute top-0 right-0 h-4 w-4 bg-primary text-white text-[10px] flex items-center justify-center rounded-full">2</span>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+<!-- Page Header -->
+<header class="mb-12">
+<h1 class="text-4xl font-light tracking-tight mb-2">Your Shopping Bag</h1>
+<p class="text-slate-500 dark:text-slate-400 font-medium">2 Items in your selection</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Cart Items List -->
+<div class="lg:col-span-8">
+<div class="space-y-8">
+<!-- Item 1 -->
+<div class="flex flex-col sm:flex-row gap-6 p-6 bg-white dark:bg-background-dark/40 rounded-xl border border-primary/5 luxury-shadow">
+<div class="w-full sm:w-40 aspect-[3/4] overflow-hidden rounded-lg bg-slate-100">
+<img alt="Red Punjabi Suit" class="w-full h-full object-cover" data-alt="Elegant red embroidered Punjabi suit on mannequin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoQ-P6pYhk4tUmojuJMTUL6jF5d9cSDcEJUIbvEbsZId3NAD4Mm4iD653lA_0dhrN5QI5183XT3bv4ZezIYiiu1zGX0ENTVZRXuPBSXtyUXcWEiMQ8w3BPnVie_BqEuOdWaezb9VZMw_8xXU8keon_Q4ZEM5G3n18qjJD30FU7EwLoR5FpaJlRPxd6yVXzMm8KfptWKmvdLWqirM05hNvOpBzh52c3QWQhBSGdeciO4hEOsNI1sVR9XQZDxvajSwuT2R69zo1OZ80"/>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-semibold mb-1">Hand-Embroidered Phulkari Suit</h3>
+<p class="text-sm text-slate-500 mb-4 tracking-wide uppercase">SKU: RPS-2024-001</p>
+<div class="flex space-x-6 text-sm">
+<p><span class="text-slate-400 uppercase text-xs block mb-1">Size</span> <span class="font-medium">Medium</span></p>
+<p><span class="text-slate-400 uppercase text-xs block mb-1">Color</span> <span class="font-medium">Royal Red</span></p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-xl font-bold text-primary">$349.00</p>
+</div>
+</div>
+<div class="flex items-center justify-between mt-8">
+<div class="flex items-center border border-primary/10 rounded-lg bg-background-light dark:bg-slate-800 overflow-hidden">
+<button class="px-3 py-1 hover:bg-primary/10 transition-colors">
+<span class="material-icons text-sm align-middle">remove</span>
+</button>
+<input class="w-12 text-center border-none bg-transparent text-sm focus:ring-0 font-bold" type="text" value="1"/>
+<button class="px-3 py-1 hover:bg-primary/10 transition-colors">
+<span class="material-icons text-sm align-middle">add</span>
+</button>
+</div>
+<button class="flex items-center text-slate-400 hover:text-primary transition-colors text-sm uppercase tracking-widest font-bold">
+<span class="material-icons text-lg mr-1">delete_outline</span>
+                                    Remove
+                                </button>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex flex-col sm:flex-row gap-6 p-6 bg-white dark:bg-background-dark/40 rounded-xl border border-primary/5 luxury-shadow">
+<div class="w-full sm:w-40 aspect-[3/4] overflow-hidden rounded-lg bg-slate-100">
+<img alt="Cream Punjabi Suit" class="w-full h-full object-cover" data-alt="Cream color silk punjabi suit with gold border" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnjzXUeAkSN0hD6FoNvx-5rSrA5OwEjOzkOTphMES7flkQyY3ivUfn9bakonKQbm3DuPEyFrkmABN3HonDrBStbXVMet6SCgtJYaXtVWqBKTHNBt0K7N-e8QErGlckegu_K_E-QZ4-eVMfoXO0G-Til5zkmcMEHIojTFJfFso_y_p8UP_tQYTNTAKE1vqk9BA3_EvJPJt3cAAXMVR8y7LWHxM5Q-2eBQ3uSUCJhQWwlTsSTh35hMJvNAVfSvSEEP4SrM73Dpj7Ds4"/>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-semibold mb-1">Zardosi Silk Anarkali</h3>
+<p class="text-sm text-slate-500 mb-4 tracking-wide uppercase">SKU: RPS-2024-089</p>
+<div class="flex space-x-6 text-sm">
+<p><span class="text-slate-400 uppercase text-xs block mb-1">Size</span> <span class="font-medium">Custom Fit</span></p>
+<p><span class="text-slate-400 uppercase text-xs block mb-1">Color</span> <span class="font-medium">Antique Cream</span></p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-xl font-bold text-primary">$599.00</p>
+</div>
+</div>
+<div class="flex items-center justify-between mt-8">
+<div class="flex items-center border border-primary/10 rounded-lg bg-background-light dark:bg-slate-800 overflow-hidden">
+<button class="px-3 py-1 hover:bg-primary/10 transition-colors">
+<span class="material-icons text-sm align-middle">remove</span>
+</button>
+<input class="w-12 text-center border-none bg-transparent text-sm focus:ring-0 font-bold" type="text" value="1"/>
+<button class="px-3 py-1 hover:bg-primary/10 transition-colors">
+<span class="material-icons text-sm align-middle">add</span>
+</button>
+</div>
+<button class="flex items-center text-slate-400 hover:text-primary transition-colors text-sm uppercase tracking-widest font-bold">
+<span class="material-icons text-lg mr-1">delete_outline</span>
+                                    Remove
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8">
+<a class="inline-flex items-center text-sm font-bold uppercase tracking-widest hover:text-primary transition-colors" href="#">
+<span class="material-icons mr-2 text-sm">arrow_back</span>
+                        Continue Shopping
+                    </a>
+</div>
+</div>
+<!-- Cart Totals Sidebar -->
+<aside class="lg:col-span-4 sticky top-28">
+<div class="bg-white dark:bg-background-dark/40 rounded-xl border border-primary/10 luxury-shadow p-8">
+<h2 class="text-xl font-bold mb-6 tracking-tight uppercase">Order Summary</h2>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between text-slate-600 dark:text-slate-400">
+<span>Subtotal</span>
+<span class="font-semibold text-slate-900 dark:text-white">$948.00</span>
+</div>
+<div class="flex justify-between text-slate-600 dark:text-slate-400">
+<span>Estimated Shipping</span>
+<span class="text-slate-900 dark:text-white">Complimentary</span>
+</div>
+<div class="flex justify-between text-slate-600 dark:text-slate-400">
+<span>Tax (Calculated at checkout)</span>
+<span class="text-slate-900 dark:text-white">--</span>
+</div>
+</div>
+<div class="mb-8">
+<label class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-2">Promo Code</label>
+<div class="flex gap-2">
+<input class="flex-1 bg-background-light dark:bg-slate-800 border-primary/10 rounded-lg text-sm focus:ring-primary focus:border-primary" placeholder="Enter code" type="text"/>
+<button class="px-4 py-2 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-bold uppercase hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">Apply</button>
+</div>
+</div>
+<div class="pt-6 border-t border-primary/10 mb-8">
+<div class="flex justify-between items-end">
+<span class="text-lg font-light">Total</span>
+<span class="text-3xl font-extrabold text-primary">$948.00</span>
+</div>
+</div>
+<button class="w-full bg-primary text-white py-4 rounded-lg font-bold uppercase tracking-[0.2em] text-sm hover:opacity-90 transition-all flex items-center justify-center space-x-2">
+<span>Proceed to Checkout</span>
+<span class="material-icons text-sm">lock</span>
+</button>
+<div class="mt-8 space-y-4">
+<div class="flex items-center space-x-3 text-xs text-slate-500">
+<span class="material-icons text-sm text-green-600">verified_user</span>
+<span>Secure checkout powered by RoyalPay</span>
+</div>
+<div class="flex items-center space-x-3 text-xs text-slate-500">
+<span class="material-icons text-sm">local_shipping</span>
+<span>Standard delivery within 3-5 working days</span>
+</div>
+<div class="flex items-center space-x-3 text-xs text-slate-500">
+<span class="material-icons text-sm">assignment_return</span>
+<span>14-day hassle-free returns policy</span>
+</div>
+</div>
+</div>
+<!-- Trust Badge Banner -->
+<div class="mt-6 flex justify-center items-center space-x-4 opacity-40 grayscale contrast-125">
+<span class="material-icons text-3xl">credit_card</span>
+<span class="material-icons text-3xl">account_balance</span>
+<span class="material-icons text-3xl">payments</span>
+</div>
+</aside>
+</div>
+</main>
+<footer class="border-t border-primary/5 mt-20 py-12 bg-white dark:bg-background-dark/20">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 text-sm">
+<div>
+<h4 class="font-bold uppercase tracking-widest mb-6">Customer Care</h4>
+<ul class="space-y-3 text-slate-500">
+<li><a class="hover:text-primary transition-colors" href="#">Track Order</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Shipping Info</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Returns &amp; Exchanges</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Size Guide</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold uppercase tracking-widest mb-6">About Us</h4>
+<ul class="space-y-3 text-slate-500">
+<li><a class="hover:text-primary transition-colors" href="#">Our Story</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Artisans</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Sustainability</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold uppercase tracking-widest mb-6">Contact</h4>
+<ul class="space-y-3 text-slate-500">
+<li>support@royalpunjabi.com</li>
+<li>+1 (800) ROYAL-PB</li>
+<li>Visit our Flagship Store</li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold uppercase tracking-widest mb-6">Newsletter</h4>
+<p class="text-slate-500 mb-4">Join for exclusive boutique previews.</p>
+<div class="flex">
+<input class="flex-1 bg-background-light dark:bg-slate-800 border-none rounded-l-lg text-sm focus:ring-1 focus:ring-primary" placeholder="Your Email" type="email"/>
+<button class="bg-primary text-white px-4 rounded-r-lg font-bold uppercase text-xs tracking-widest">Join</button>
+</div>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-primary/5 text-center text-xs text-slate-400 uppercase tracking-[0.2em]">
+                © 2024 Royal Punjabi Boutique. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>

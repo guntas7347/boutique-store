@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d41121",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221012",
+                        "gold-accent": "#c5a059",
+                        "cream-soft": "#fdfbf7"
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .floral-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M50 20c-2-10-10-10-10-10s0 0-10 10 0 10 10 10 8 0 10-10zm0 60c2 10 10 10 10 10s0 0 10-10 0-10-10-10-8 0-10 10zm-30-30c-10-2-10-10-10-10s0 0 10-10 10 0 10 10 0 8-10 10zm60 0c10 2 10 10 10 10s0 0-10 10-10 0-10-10 0-8 10-10z' fill='%23c5a059' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+    </style>
+<title>Order Confirmation - Royal Punjabi Boutique</title>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark min-h-screen">
+<!-- Subtle Background Pattern -->
+<div class="fixed inset-0 floral-pattern pointer-events-none opacity-40"></div>
+<div class="relative z-10">
+<!-- Header/Navbar -->
+<header class="w-full py-6 px-8 border-b border-gold-accent/10 flex justify-between items-center bg-white/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="text-2xl font-serif font-bold text-primary tracking-widest uppercase">
+                Royal Punjabi
+            </div>
+<div class="text-xs uppercase tracking-[0.2em] font-semibold text-neutral-500 dark:text-neutral-400">
+                The Heritage Collection
+            </div>
+</header>
+<main class="max-w-5xl mx-auto px-4 py-12">
+<!-- Celebratory Header Section -->
+<div class="text-center mb-16">
+<div class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-primary/10 mb-6">
+<span class="material-icons text-primary text-4xl">check_circle</span>
+</div>
+<h1 class="font-serif text-5xl md:text-6xl text-neutral-800 dark:text-white mb-4 italic">
+                    Thank You for Your Order
+                </h1>
+<p class="text-lg text-neutral-600 dark:text-neutral-400 max-w-2xl mx-auto mb-6">
+                    Your exquisite selection from our boutique has been confirmed. We are now preparing your heritage pieces with the utmost care.
+                </p>
+<div class="inline-block px-6 py-2 bg-cream-soft border border-gold-accent/30 rounded-full">
+<span class="text-sm font-semibold text-gold-accent tracking-widest uppercase">Order #RP-88291042</span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+<!-- Left: Order Details & Progress -->
+<div class="lg:col-span-2 space-y-8">
+<!-- Progress Tracker -->
+<div class="bg-white dark:bg-neutral-900 p-8 rounded-xl shadow-sm border border-neutral-100 dark:border-neutral-800">
+<div class="flex justify-between items-center mb-8">
+<h2 class="font-serif text-2xl text-neutral-800 dark:text-white">Delivery Timeline</h2>
+<span class="text-sm font-medium text-primary">Expected: Oct 12 - Oct 15</span>
+</div>
+<div class="relative flex items-center justify-between">
+<!-- Track Line -->
+<div class="absolute left-0 top-1/2 -translate-y-1/2 w-full h-0.5 bg-neutral-200 dark:bg-neutral-800"></div>
+<div class="absolute left-0 top-1/2 -translate-y-1/2 w-1/4 h-0.5 bg-primary"></div>
+<!-- Steps -->
+<div class="relative flex flex-col items-center">
+<div class="w-4 h-4 rounded-full bg-primary border-4 border-white dark:border-neutral-900 z-10"></div>
+<span class="mt-2 text-xs font-bold text-primary uppercase">Placed</span>
+</div>
+<div class="relative flex flex-col items-center">
+<div class="w-4 h-4 rounded-full bg-neutral-300 dark:bg-neutral-700 border-4 border-white dark:border-neutral-900 z-10"></div>
+<span class="mt-2 text-xs font-semibold text-neutral-400 uppercase">Tailoring</span>
+</div>
+<div class="relative flex flex-col items-center">
+<div class="w-4 h-4 rounded-full bg-neutral-300 dark:bg-neutral-700 border-4 border-white dark:border-neutral-900 z-10"></div>
+<span class="mt-2 text-xs font-semibold text-neutral-400 uppercase">Shipped</span>
+</div>
+<div class="relative flex flex-col items-center">
+<div class="w-4 h-4 rounded-full bg-neutral-300 dark:bg-neutral-700 border-4 border-white dark:border-neutral-900 z-10"></div>
+<span class="mt-2 text-xs font-semibold text-neutral-400 uppercase">Delivered</span>
+</div>
+</div>
+</div>
+<!-- Item Summary -->
+<div class="bg-white dark:bg-neutral-900 rounded-xl shadow-sm border border-neutral-100 dark:border-neutral-800 overflow-hidden">
+<div class="p-6 border-b border-neutral-100 dark:border-neutral-800">
+<h2 class="font-serif text-2xl text-neutral-800 dark:text-white">Order Summary</h2>
+</div>
+<div class="divide-y divide-neutral-100 dark:divide-neutral-800">
+<!-- Item 1 -->
+<div class="p-6 flex items-center gap-6">
+<div class="w-24 h-32 bg-background-light rounded overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Traditional red embroidered Punjabi suit" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYBWpQce0-KEfDANUbGMt0kdDCvYASdwo13FlC3bjvwvpxiJiCpx_frqAjWq_y98itsEax7kDCHJHnk6P62hf5FZLnbZPR2mySJc6_VuliDVNN2xhygZvrOZJJhsNLrOUWrgtjeHZ34mxC43xIMLzF3q49LVxKwVS-Bxz6r32I6BI3bjtJgDv7I3sViTrZzcjmYGckkGxrc1z21k1wWTkd2ilf4YDBVae5NNNEx6LQheNT1FhmiuGRwQ5Rw9DlgldMfftywUEEeXc"/>
+</div>
+<div class="flex-grow">
+<h3 class="font-semibold text-lg text-neutral-800 dark:text-white">The Empress Anarkali Set</h3>
+<p class="text-sm text-neutral-500">Size: Custom Tailored (M) • Color: Royal Maroon</p>
+<p class="text-sm text-neutral-500 mt-1">Quantity: 1</p>
+</div>
+<div class="text-right">
+<span class="font-bold text-lg text-neutral-800 dark:text-white">$349.00</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="p-6 flex items-center gap-6">
+<div class="w-24 h-32 bg-background-light rounded overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Gold silk embroidered dupatta accessory" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoXOW8IguTvZkIqGSVRUq6HlH2BxxqjycqM3La-HihW5w8Jj3UlzbqhGTzcy4vb-an4QGGVx0M1xYNTuljlxtRzz5xfXuf6FW4S5ZXdzq0yZB7i9u6JLBH39CLx6AtYDhUhxs4YL0KaqxUJsesJX05dnlDKDQ_syGquIHsLL-ruWUv8OQMk-NACTxnJt1yvL4s0B7YHFAnmsA4QNrMiqDs-C3F1wgtEkybbNbBMGlnCBXkkork8ETsfBAjUYVcSHmz64CXE9d-ZO4"/>
+</div>
+<div class="flex-grow">
+<h3 class="font-semibold text-lg text-neutral-800 dark:text-white">Zari Work Silk Dupatta</h3>
+<p class="text-sm text-neutral-500">One Size • Color: Antique Gold</p>
+<p class="text-sm text-neutral-500 mt-1">Quantity: 1</p>
+</div>
+<div class="text-right">
+<span class="font-bold text-lg text-neutral-800 dark:text-white">$125.00</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Shipping and Payment Details -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-white dark:bg-neutral-900 p-6 rounded-xl shadow-sm border border-neutral-100 dark:border-neutral-800">
+<div class="flex items-center gap-2 mb-4 text-gold-accent">
+<span class="material-icons text-sm">local_shipping</span>
+<h3 class="text-xs uppercase tracking-widest font-bold">Shipping Address</h3>
+</div>
+<p class="text-neutral-700 dark:text-neutral-300 leading-relaxed">
+                                Aradhya Malhotra<br/>
+                                452 Heritage Gardens, Apt 4B<br/>
+                                South Extension Part II<br/>
+                                New Delhi, 110049<br/>
+                                India
+                            </p>
+</div>
+<div class="bg-white dark:bg-neutral-900 p-6 rounded-xl shadow-sm border border-neutral-100 dark:border-neutral-800">
+<div class="flex items-center gap-2 mb-4 text-gold-accent">
+<span class="material-icons text-sm">credit_card</span>
+<h3 class="text-xs uppercase tracking-widest font-bold">Payment Method</h3>
+</div>
+<p class="text-neutral-700 dark:text-neutral-300">
+                                Visa ending in •••• 8812<br/>
+<span class="text-sm text-neutral-500 italic mt-2 block">Transaction ID: TXN_99120AS</span>
+</p>
+</div>
+</div>
+</div>
+<!-- Right: Totals and Actions -->
+<div class="space-y-6">
+<div class="bg-white dark:bg-neutral-900 p-8 rounded-xl shadow-sm border border-neutral-100 dark:border-neutral-800 sticky top-8">
+<h2 class="font-serif text-2xl text-neutral-800 dark:text-white mb-6">Payment Summary</h2>
+<div class="space-y-4 text-neutral-600 dark:text-neutral-400">
+<div class="flex justify-between">
+<span>Subtotal</span>
+<span class="text-neutral-800 dark:text-white font-medium">$474.00</span>
+</div>
+<div class="flex justify-between">
+<span>Shipping (Express)</span>
+<span class="text-neutral-800 dark:text-white font-medium">$15.00</span>
+</div>
+<div class="flex justify-between">
+<span>Tax (GST)</span>
+<span class="text-neutral-800 dark:text-white font-medium">$42.66</span>
+</div>
+<div class="pt-4 mt-4 border-t border-neutral-100 dark:border-neutral-800 flex justify-between items-baseline">
+<span class="text-neutral-800 dark:text-white font-bold text-lg">Total Amount</span>
+<span class="text-primary font-extrabold text-3xl">$531.66</span>
+</div>
+</div>
+<div class="mt-8 space-y-4">
+<button class="w-full bg-primary hover:bg-red-700 text-white font-bold py-4 rounded-lg shadow-lg shadow-primary/20 transition-all uppercase tracking-widest text-sm">
+                                Continue Shopping
+                            </button>
+<button class="w-full bg-white dark:bg-neutral-800 border-2 border-primary/20 text-primary hover:bg-primary/5 font-bold py-4 rounded-lg transition-all uppercase tracking-widest text-sm flex items-center justify-center gap-2">
+<span class="material-icons text-sm">print</span> Print Invoice
+                            </button>
+</div>
+<div class="mt-8 pt-8 border-t border-neutral-100 dark:border-neutral-800 text-center">
+<p class="text-xs text-neutral-500 leading-loose">
+                                Need help with your order? Our artisans are here to assist you.<br/>
+<a class="text-primary font-bold hover:underline" href="#">Contact Concierge</a>
+</p>
+</div>
+</div>
+<!-- Newsletter or Loyalty Subtle Card -->
+<div class="bg-primary/5 p-6 rounded-xl border border-primary/10">
+<h4 class="font-serif text-lg text-primary mb-2">Join the Royal Circle</h4>
+<p class="text-xs text-neutral-600 dark:text-neutral-400 mb-4 leading-relaxed">
+                            Sign up for early access to our limited festive drops and exclusive styling guides.
+                        </p>
+<div class="flex gap-2">
+<input class="bg-white dark:bg-neutral-800 border-neutral-200 dark:border-neutral-700 rounded text-sm w-full focus:ring-primary focus:border-primary" placeholder="Email address" type="email"/>
+<button class="bg-primary text-white p-2 rounded">
+<span class="material-icons">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="py-12 mt-12 border-t border-gold-accent/10 text-center text-neutral-500 text-sm">
+<p>© 2024 Royal Punjabi Boutique. All rights reserved.</p>
+<div class="flex justify-center gap-6 mt-4 uppercase tracking-[0.2em] text-[10px] font-bold">
+<a class="hover:text-primary transition-colors" href="#">Privacy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms</a>
+<a class="hover:text-primary transition-colors" href="#">Returns</a>
+</div>
+</footer>
+</div>
+</body></html>

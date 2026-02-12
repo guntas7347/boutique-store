@@ -1,0 +1,63 @@
+import { Product } from '@/types';
+
+export const products: Product[] = [
+    {
+        id: '1',
+        name: 'Zari-Work Velvet Anarkali',
+        category: 'Heritage Collection',
+        price: 24999,
+        originalPrice: 32000,
+        image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAec-Mwykbnv1aKhC1YPUvSk6Cq8g4nN6tYPmfUIEeygVdUr_P-t4tEQ0CUo9qkddVKjFZaqXsrXkAjIaf9ztEUOG7hQR-HldwD151pgqySMwigSkJYFewmOK7l12aFJ2_4rjV_3bxxWvsJilFqZT3PRl3s5oqUvYAlkLq2Zd-iBtd2aI26NeXUSgUVhSotsRZ6YVazREKhz5NarekNW64NWI-KZHPdb0p58WhJtm161mPDE3qrOxTgSm5NRVXjMYyogJlu0Ug-oEk',
+        alt: 'Elegant maroon Anarkali suit with gold embroidery',
+        isNew: true,
+        description: 'Heritage Collection | Deep Maroon',
+    },
+    {
+        id: '2',
+        name: 'Silk Tussar Sharara',
+        category: 'Minimalist Luxe',
+        price: 18500,
+        image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAznP16Is-2WZrRqJsbQj4NjQKg7eUtoKhpQyhk95e8gBe9A2FgXfrnmiDZ2yh9A7N5zCsgslLUM-UEU7ePXH8EvNE8EMfoVOp3gaSDBsWi3KJ-__cg5MmLuls3b0KjNc4yjbHlP6q2vOl6NlwRhIE_ah3TQ5WYVOxeTDijCeiVMnLu0mheFJppGshmrvv141unKQ7G2LlFimJb2-ylcVeTHtfz_O-fIObBNiIsg2mG_ftIxdWd_DRnMvxPzmpAk4IBPNPJFmy_py4',
+        alt: 'Cream and gold silk Salwar Kameez set',
+        description: 'Minimalist Luxe | Ivory Cream',
+    },
+    {
+        id: '3',
+        name: 'Emerald Gota Patti Suit',
+        category: 'Festive Edit',
+        price: 14999,
+        originalPrice: 20000,
+        image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCAhdIQYCrhp_3tlBiVhtY0PMhf_1BFPZrGNSqrMcz6GAkQ7dHk1JenHfgh8BmiGxxnbW-zn5XXbEq3M2tWWMS06DzICcvzxvdD4SS81Y6R9xVMvdizc4u8mQ8PHYryVbYmK2kr6FlbGonzO2QBEcboM4J3QvYlI1xmFcmFKBl4nhCMzTitXXgtsguOoEUiU9W9JfdZ4hDzGA5SnhVMs1xreM2fAxHQYd8VQBLOulGua0x87WAIpeVT7Zbb60KPq5sIVKVLZXSyuU8',
+        alt: 'Handcrafted emerald green Punjabi suit',
+        isNew: true, // Label says "Limited" but using New for consistent key
+        description: 'Festive Edit | Forest Green',
+    },
+    {
+        id: '4',
+        name: 'Peachy Blossom Patiala',
+        category: 'Daily Luxe',
+        price: 9999,
+        image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuArH2arKEjbUynzh_HUqCPxpo73YuEIeH9Q2dqRxe2gog4VmwUE8N2uCfix4JNyNAQHIe1LKci8o5Ow_R2Cuq9Lx-5Dp2A998A_IDC464lOxJDDzHNN7W9dUIIDi6WaHaoJZtjVX3LvxR_Z4kh-wzx6W7TsF55KcNHyV4xH42gh5f3lGyGS3AMiyEXTe_gikcAkogUUI52hN_kZZ8Vl7pWIOwEVRtLZEbznIFvrpV-wWNmPU-6URwG0ZcY_3W9rMouton6uiL3hR6w',
+        alt: 'Pastel pink embroidered dupatta and suit',
+        description: 'Daily Luxe | Pastel Pink',
+    },
+    {
+        id: '5',
+        name: 'Sun-Drenched Silk Set',
+        category: 'Bridal Haldi',
+        price: 32000,
+        image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCkh8saIprOrkgSzgMC3nGQa6BwYLGh2s-xhNZFI7-tGOkxsXmckAkk_lHA-z-LYtabzG-sT2aHEAx7ayodkpqJrowSXkN8u_6GT0mNINvxT-B19eFaYVt4zOw1NVOBw-8KuGRP3ujShjqUjKWY_cxmLKnrai5iluqN3MGPY6eH4Y-tAWPdOfYTHEbFdecnODB93AnLfr1qBRg6riKU0MspDY-ttdD7WqjpClNahrz8ar6tze_CtEwP0OhEt3-QE-OEO1H1Pb5DYeg',
+        alt: 'Mustard yellow silk festive Punjabi suit',
+        description: 'Bridal Haldi | Mustard Gold',
+    },
+    {
+        id: '6',
+        name: 'Midnight Silver Anarkali',
+        category: 'Royal Night',
+        price: 45000,
+        image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCclQjTnxolqFRREmbV4IdaP-zx5nhPfNAC-6UVkMScLtOjzoLCrM1y0-geuykHGxEziV3y5jn0Zpj8SqCtdM7hnIM_C-s6Vxr-VOSLZsCQM843vkUQQieCXsJBu41o14C26V_ySuXy3r2hlceSBKhyyCM_i55nJP7pFuDSsmc2aNbjyt5LnvXPTA378-PT7SP04z-IUY8KZiwxHK8LLTPUmURTxYihNAzS_ecckMQxMGio6QmA-EPt44Amu2pVi0gET4qfT560sfc',
+        alt: 'Midnight blue velvet suit with silver embroidery',
+        isSoldOut: true,
+        description: 'Royal Night | Deep Navy',
+    },
+];
