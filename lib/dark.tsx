@@ -2,7 +2,7 @@ import { useEffect, useState, useCallback } from "react";
 
 type Mode = "dark" | "light";
 
-const DEFAULT_MODE: Mode = "dark";
+const DEFAULT_MODE: Mode = "light";
 
 export function useDarkMode() {
   const [mode, setMode] = useState<Mode>(DEFAULT_MODE);
